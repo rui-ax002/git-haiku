@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "git-haiku"
+version = "0.1.0"
+description = "Transform your git commits and code changes into poetic Zen haikus."
+readme = "README.md"
+authors = [
+    { name = "OpenCode Creator", email = "creator@opencode.ai" }
+]
+license = { text = "MIT" }
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+git-haiku = "git_haiku.cli:main"
